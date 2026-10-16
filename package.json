@@ -1,0 +1,21 @@
+{
+  " name\: \tailnet-doctor\,
+ \version\: \0.1.0\,
+ \description\: \Diagnostic toolkit for Tailscale tailnet connectivity — port reachability ACL policy routing and daemon health.\,
+ \type\: \module\,
+ \main\: \src/index.ts\,
+ \scripts\: {
+ \start\: \bun src/index.ts\,
+ \test\: \bun test\,
+ \lint\: \bunx @biomejs/biome check .\,
+ \fmt\: \bunx @biomejs/biome format --write .\
+ },
+ \dependencies\: {
+ \@tailnet/doctor-core\: \workspace:*\
+ },
+ \devDependencies\: {
+ \@biomejs/biome\: \^1.9.4\,
+ \@types/bun\: \latest\
+ },
+ \trustedDependencies\: [\@biomejs/biome\]
+}
